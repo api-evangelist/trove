@@ -1,4 +1,4 @@
-# Trove (trove)
+# Trove
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,28 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Search through the National Library of Australia collection of 1000s of digitised newspapers
+Trove is the National Library of Australia's discovery service. It gives a single point of entry to more than 14 billion digital items from hundreds of Australian libraries, museums, galleries, media, government and community partners. Its public API (version 3) returns machine-readable search results and metadata records for digitised newspaper and gazette articles, magazines and newsletters, lists, works (books, images, maps, music, sound, video, archives, journal articles), people and organisations, newspaper titles and contributors. A free Trove account and an API key are required.
 
-**APIs.yml:** [apis.yml](apis.yml)
+**Areas:** News · Public APIs · Libraries · Cultural Heritage · Digitised Newspapers · Archives · Open Data · Australia · Search
 
-## Type
-- **x-type:** company
-- **x-tier:** 3 (bulk-registered from public-apis)
-- **source:** [public-apis/public-apis](https://github.com/public-apis/public-apis) — category: News
+## Trove on APIs.io
 
-## API
-- **Trove** — [Documentation](https://trove.nla.gov.au/about/create-something/using-api)
+Everything profiled for Trove is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trove/](https://apis.io/providers/trove/)** — or go straight to one of the APIs or properties below.
 
-## Tags
-News, Public APIs
+### APIs (6)
 
-## Notes
-This entry was bulk-registered as part of a public-apis catalog sweep on 2026-05-28.
-A real OpenAPI artifact will be added during a follow-up enrichment pass if the provider publishes one.
+- [Trove Contributor API](https://apis.io/apis/trove/trove-contributor-api/) — Contributors
+- [Trove List API](https://apis.io/apis/trove/trove-list-api/) — Lists
+- [Trove Newspaper API](https://apis.io/apis/trove/trove-newspaper-api/) — Newspapers and Gazettes
+- [Trove People API](https://apis.io/apis/trove/trove-people-api/) — People and Organisations
+- [Trove Search API](https://apis.io/apis/trove/trove-search-api/) — Search
+- [Trove Work API](https://apis.io/apis/trove/trove-work-api/) — Works
 
-## Timestamps
-- **Created:** 2026-05-28
-- **Modified:** 2026-05-28
+### Published properties
 
-## Maintainers
-- **Kin Lane** — kin@apievangelist.com
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Trove Agentic Access](https://apis.io/agentic-access/trove/trove-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [article](https://apis.io/schemas/trove/trove-article/)
+- [articleTitle](https://apis.io/schemas/trove/trove-article-title/)
+- [contributor](https://apis.io/schemas/trove/trove-contributor/)
+- [list](https://apis.io/schemas/trove/trove-list/)
+- [people](https://apis.io/schemas/trove/trove-people/)
+- [work](https://apis.io/schemas/trove/trove-work/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trove Context](https://apis.io/jsonld/trove/trove-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Trove Openapi Overlay](https://apis.io/overlays/trove/trove-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Trove API Rules](https://apis.io/rules/trove/trove-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trove Authentication](https://apis.io/security/trove/trove-authentication/)
+- [Trove Domain Security](https://apis.io/security/trove/trove-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Trove Plans Pricing](https://apis.io/plans/trove/trove-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Trove Rate Limits](https://apis.io/rate-limits/trove/trove-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trove.nla.gov.au/)
+- [Support](https://trove.nla.gov.au/help)
+- [Changelog](https://trove.nla.gov.au/about/what-trove/technical-ecosystem/trove-system-updates)
+- [Blog](https://trove.nla.gov.au/news?type=trove_blog)
+- [Terms of service](https://trove.nla.gov.au/about/policies/terms-use)
+- [Privacy policy](https://trove.nla.gov.au/about/policies/privacy)
+
+## API Evangelist rating
+
+**Kin Score 58.3** — strong · rubric 0.24.0 · scored 2026-10-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 59.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.6 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 34.2 |
+
+**Agent readiness 55.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+
+**Regulatory alignment 24.5** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trove/](https://apis.io/providers/trove/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trove: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trove/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
