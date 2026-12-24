@@ -66,7 +66,7 @@
 
 Trove is the National Library of Australia's discovery service. It gives a single point of entry to more than 14 billion digital items from hundreds of Australian libraries, museums, galleries, media, government and community partners. Its public API (version 3) returns machine-readable search results and metadata records for digitised newspaper and gazette articles, magazines and newsletters, lists, works (books, images, maps, music, sound, video, archives, journal articles), people and organisations, newspaper titles and contributors. A free Trove account and an API key are required.
 
-**Areas:** News · Public APIs · Libraries · Cultural Heritage · Digitised Newspapers · Archives · Open Data · Australia · Search
+**Areas:** News · Public APIs · Library · Cultural Heritage · Digitised Newspapers · Archives · Open Data · Australia · Search
 
 ## Trove on APIs.io
 
@@ -84,6 +84,12 @@ Everything profiled for Trove is published on APIs.io rather than in this reposi
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [Trove MCP server (candidate)](https://apis.io/servers/trove/trove-mcp-server-candidate/)
 
 #### Agentic access (1)
 
@@ -108,11 +114,17 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Trove Context](https://apis.io/jsonld/trove/trove-context/)
 
-#### Overlays (1)
+#### Overlays (7)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Trove Contributor Api Phrasing Overlay](https://apis.io/overlays/trove/trove-contributor-api-phrasing-overlay/)
+- [Trove List Api Phrasing Overlay](https://apis.io/overlays/trove/trove-list-api-phrasing-overlay/)
+- [Trove Newspaper Api Phrasing Overlay](https://apis.io/overlays/trove/trove-newspaper-api-phrasing-overlay/)
 - [Trove Openapi Overlay](https://apis.io/overlays/trove/trove-openapi-overlay/)
+- [Trove People Api Phrasing Overlay](https://apis.io/overlays/trove/trove-people-api-phrasing-overlay/)
+- [Trove Search Api Phrasing Overlay](https://apis.io/overlays/trove/trove-search-api-phrasing-overlay/)
+- [Trove Work Api Phrasing Overlay](https://apis.io/overlays/trove/trove-work-api-phrasing-overlay/)
 
 #### Governance rules (1)
 
@@ -152,42 +164,49 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.3** — strong · rubric 0.24.0 · scored 2026-10-21
+**Kin Score 49.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 59.0 |
-| Contract governance | 79.1 |
-| Operational transparency | 42.6 |
-| Developer ergonomics | 63.6 |
-| Access clarity | 34.2 |
+| Discoverability | 76.8 |
+| Contract quality | 65.1 |
+| Contract governance | 22.0 |
+| Operational transparency | 40.5 |
+| Developer ergonomics | 58.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 55.6** — agent-ready (gated down from agent-native)
+**Agent readiness 46.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | verified |
+| Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Government & Public Sector
+**Regulatory alignment 18.6** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trove/](https://apis.io/providers/trove/).
 
